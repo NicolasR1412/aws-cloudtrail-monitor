@@ -1,0 +1,59 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "Root",
+        "arn": "arn:aws:iam::123456789012:root",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-03-26T21:35:37Z",
+      "eventSource": "account.amazonaws.com",
+      "eventName": "GetAccountInformation",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.10",
+      "eventID": "11111111-1111-1111-1111-111111111111"
+    },
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "Root",
+        "arn": "arn:aws:iam::123456789012:root",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-03-26T21:36:10Z",
+      "eventSource": "notifications.amazonaws.com",
+      "eventName": "ListManagedNotificationEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.10",
+      "eventID": "22222222-2222-2222-2222-222222222222"
+    },
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "Root",
+        "arn": "arn:aws:iam::123456789012:root",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-03-26T21:36:45Z",
+      "eventSource": "account.amazonaws.com",
+      "eventName": "GetAlternateContact",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.10",
+      "eventID": "33333333-3333-3333-3333-333333333333",
+      "errorCode": "ResourceNotFoundException"
+    }
+  ]
+}

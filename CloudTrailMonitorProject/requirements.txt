@@ -1,0 +1,3 @@
+# This project uses only Python standard library
+# No external dependencies required
+# S3 bucket CloudTrail .json log files are required for usage (see sample_log.json for expected format)
